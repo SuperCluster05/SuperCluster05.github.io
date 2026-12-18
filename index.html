@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abhijeet Singh · Java Backend & Cloud Developer</title>
+  <meta name="description" content="Abhijeet Singh, M.Tech CSE student at TIET. Java and Spring Boot backend developer building secure, tested systems: Secure Banking Platform, Predictive Auto-Scaler and more.">
+  <meta name="author" content="Abhijeet Singh">
+  <meta name="theme-color" content="#0a1211">
+  <link rel="canonical" href="https://supercluster05.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abhijeet Singh · Java Backend & Cloud Developer">
+  <meta property="og:description" content="Secure, tested backend systems with Java, Spring Boot and AWS. Projects, experience and contact.">
+  <meta property="og:url" content="https://supercluster05.github.io/">
+  <meta property="og:image" content="https://supercluster05.github.io/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abhijeet Singh",
+    "jobTitle": "Software Developer (Java Backend & Cloud)",
+    "url": "https://supercluster05.github.io/",
+    "email": "mailto:abhiwahi155@gmail.com",
+    "alumniOf": ["Thapar Institute of Engineering & Technology", "Noida Institute of Engineering & Technology"],
+    "sameAs": [
+      "https://github.com/SuperCluster05",
+      "https://www.linkedin.com/in/abhiwahi/",
+      "https://leetcode.com/u/Cluster15/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Abhijeet Singh, back to top">abhijeet<span>.</span></a>
+      <nav aria-label="Main">
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch colour theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero__text">
+        <p class="pill"><span class="dot" aria-hidden="true"></span>Open to Software Development internships</p>
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Abhijeet Singh</h1>
+        <p class="hero__role">
+          <span class="mono">&gt;</span>
+          <span id="role" aria-live="polite">Java backend developer</span><span class="caret" aria-hidden="true"></span>
+        </p>
+        <p class="hero__lead">
+          M.Tech CSE student at <strong>Thapar Institute (TIET)</strong>. I build secure, well-tested backend
+          systems with Java and Spring Boot, and I measure what I ship: latency, test coverage and failure rates.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#projects">View my work</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+        <ul class="socials" aria-label="Profiles">
+          <li><a href="https://github.com/SuperCluster05" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+          </a></li>
+          <li><a href="https://www.linkedin.com/in/abhiwahi/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+          </a></li>
+          <li><a href="https://leetcode.com/u/Cluster15/" target="_blank" rel="noopener" aria-label="LeetCode">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M13.5 0a1.4 1.4 0 0 0-1 .4L7 6.3 2.6 11a5.4 5.4 0 0 0 0 7.1l4.5 4.7c1.8 1.7 4.6 1.7 6.4 0l2.7-2.6a1.4 1.4 0 0 0-1.9-2l-2.7 2.6c-.7.7-1.8.7-2.5 0l-4.4-4.6a2.6 2.6 0 0 1 0-3.6L9 7.9l5.5-5.5A1.4 1.4 0 0 0 13.5 0zm-2.7 13.4a1.4 1.4 0 0 0 0 2.8h9.8a1.4 1.4 0 0 0 0-2.8h-9.8z"/></svg>
+          </a></li>
+          <li><a href="mailto:abhiwahi155@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a></li>
+        </ul>
+      </div>
+
+      <div class="hero__visual">
+        <div class="portrait">
+          <picture>
+            <source srcset="assets/abhijeet.webp" type="image/webp">
+            <img src="assets/abhijeet.jpg" alt="Abhijeet Singh coding at his desk" width="640" height="616" fetchpriority="high">
+          </picture>
+        </div>
+        <div class="float-card float-card--a">
+          <span class="mono muted">now</span>
+          <strong>M.Tech CSE @ TIET</strong>
+        </div>
+        <div class="float-card float-card--b">
+          <span class="mono accent">● CI passing</span>
+          <strong>185 tests</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="container stats" aria-label="Highlights">
+      <div class="stat reveal">
+        <p class="stat__num">185</p>
+        <p class="stat__label">automated tests in CI<span>Secure Banking Platform</span></p>
+      </div>
+      <div class="stat reveal">
+        <p class="stat__num">−81%</p>
+        <p class="stat__label">p95 latency, 117 → 23 ms<span>200k-row MySQL ledger</span></p>
+      </div>
+      <div class="stat reveal">
+        <p class="stat__num">184,959</p>
+        <p class="stat__label">requests, 0 failures<span>Auto-Scaler load test</span></p>
+      </div>
+      <div class="stat reveal">
+        <p class="stat__num">1638</p>
+        <p class="stat__label">LeetCode rating<span>300+ problems solved</span></p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <div class="section__head reveal">
+        <p class="kicker">01 · About</p>
+        <h2>Backend first, with a habit of proving it works.</h2>
+      </div>
+      <div class="about">
+        <div class="about__text reveal">
+          <p>
+            I'm a Computer Science post-graduate student at TIET, Patiala, with a B.Tech in CSE from NIET.
+            Most of my work lives on the server side: REST APIs, authentication, transactions and the database
+            design underneath them.
+          </p>
+          <p>
+            I like systems that stay correct under pressure, so my projects come with tests, CI pipelines
+            and benchmarks rather than just screenshots. Outside coursework I practise DSA on LeetCode and
+            helped run a 1,000+ member technical club.
+          </p>
+        </div>
+        <ul class="focus">
+          <li class="focus__card reveal">
+            <span class="focus__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></span>
+            <h3>Backend engineering</h3>
+            <p>Java, Spring Boot, REST APIs, JPA/JDBC and MySQL, in clean controller → service → repository layers.</p>
+          </li>
+          <li class="focus__card reveal">
+            <span class="focus__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <h3>Security & quality</h3>
+            <p>Spring Security with JWT, BCrypt, JUnit and Mockito tests, and GitHub Actions CI on every push.</p>
+          </li>
+          <li class="focus__card reveal">
+            <span class="focus__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 8.5a4.5 4.5 0 0 1-.5 9H7z"/></svg></span>
+            <h3>Cloud & data</h3>
+            <p>AWS (EC2, ALB, CloudWatch), Docker, and Python ML with XGBoost for forecasting workloads.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section container" id="projects">
+      <div class="section__head reveal">
+        <p class="kicker">02 · Projects</p>
+        <h2>Selected work</h2>
+      </div>
+
+      <article class="project project--featured reveal">
+        <div class="project__media">
+          <img src="assets/banking-dashboard.webp" alt="Secure Banking Platform dashboard showing account balances, a balance trend chart and recent transactions" width="1200" height="750" loading="lazy">
+        </div>
+        <div class="project__body">
+          <p class="project__meta mono">Featured · Full-stack · 2026</p>
+          <h3>Secure Banking Platform</h3>
+          <p class="project__lead">A banking REST API and web app built to be correct under concurrency and safe by default.</p>
+          <ul class="project__points">
+            <li>Spring Security with JWT, BCrypt-hashed PINs, roles and login lockout.</li>
+            <li>Row-level locks and idempotency keys stop double-spending on transfers.</li>
+            <li>Indexing cut p95 history latency from 117 to 23 ms on a 200k-row ledger.</li>
+            <li>185 tests run in GitHub Actions CI; Flyway migrations; Docker-ready.</li>
+          </ul>
+          <ul class="tags" aria-label="Tech stack">
+            <li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>MySQL</li><li>React</li><li>TypeScript</li><li>Docker</li>
+          </ul>
+          <div class="project__links">
+            <a class="btn btn--primary btn--sm" href="https://supercluster05.github.io/secure-banking-platform/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--ghost btn--sm" href="https://github.com/SuperCluster05/secure-banking-platform" target="_blank" rel="noopener">Source code <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="project__media project__media--diagram" aria-hidden="true">
+            <ol class="pipeline">
+              <li><span>01</span>Read</li>
+              <li class="is-mine"><span>02</span>Predict</li>
+              <li><span>03</span>Guard</li>
+              <li><span>04</span>Scale</li>
+              <li><span>05</span>Log</li>
+            </ol>
+            <p class="pipeline__note mono">CloudWatch → XGBoost → cost cap → Boto3 → dashboard</p>
+          </div>
+          <div class="project__body">
+            <p class="project__meta mono">M.Tech team project · ML + Cloud</p>
+            <h3>Predictive Auto-Scaler</h3>
+            <p class="project__lead">Adds servers <em>before</em> a traffic spike instead of after it, with a cost ceiling.</p>
+            <ul class="project__points">
+              <li><strong>My part:</strong> the XGBoost forecasting engine, with 16 engineered features over 10-minute windows.</li>
+              <li>27% lower error (MAE) than a straight-line trend baseline on unseen data.</li>
+              <li>The team system served 184,959 requests with 0 failures in a 10x load test.</li>
+            </ul>
+            <ul class="tags" aria-label="Tech stack">
+              <li>Python</li><li>XGBoost</li><li>Pandas</li><li>AWS</li><li>Boto3</li><li>Terraform</li>
+            </ul>
+            <div class="project__links">
+              <a class="btn btn--ghost btn--sm" href="https://github.com/SuperCluster05/predictive-autoscaler" target="_blank" rel="noopener">Source code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media project__media--mind" aria-hidden="true">
+            <div class="mood">
+              <span class="mood__row"><i></i><i></i><i class="on"></i><i></i><i></i></span>
+              <span class="mood__bar" style="--w:72%"></span>
+              <span class="mood__bar" style="--w:48%"></span>
+              <span class="mood__bar" style="--w:86%"></span>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__meta mono">Hackathon · Full-stack · AI</p>
+            <h3>Mental Health Monitoring App</h3>
+            <p class="project__lead">A wellness tracker for moods, self-tests and personal goals, with an AI assistant.</p>
+            <ul class="project__points">
+              <li>Sign-in with NextAuth; user data stored with Prisma on MongoDB.</li>
+              <li>Mood logging, a self-assessment test and goal tracking pages.</li>
+              <li>AI chat assistant powered by the Google Gemini API.</li>
+            </ul>
+            <ul class="tags" aria-label="Tech stack">
+              <li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>MongoDB</li><li>Tailwind</li><li>Gemini API</li>
+            </ul>
+            <div class="project__links">
+              <a class="btn btn--ghost btn--sm" href="https://github.com/SuperCluster05/GFG_Hack" target="_blank" rel="noopener">Source code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="more reveal">More on <a href="https://github.com/SuperCluster05?tab=repositories" target="_blank" rel="noopener">GitHub ↗</a></p>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION -->
+    <section class="section container" id="experience">
+      <div class="section__head reveal">
+        <p class="kicker">03 · Experience</p>
+        <h2>Where I've learned</h2>
+      </div>
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <p class="timeline__date mono">Aug 2026 — Present</p>
+          <div>
+            <h3>M.Tech, Computer Science & Engineering</h3>
+            <p class="timeline__org">Thapar Institute of Engineering & Technology (TIET), Patiala</p>
+            <p>Coursework and projects in cloud computing, software project management and machine learning.</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <p class="timeline__date mono">Sep — Oct 2024</p>
+          <div>
+            <h3>Java Development Intern</h3>
+            <p class="timeline__org">Cognifyz Technologies · Greater Noida</p>
+            <p>Built Java, Spring Boot and JDBC backend services, and handled debugging, functional testing and performance tuning in Agile cycles.</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <p class="timeline__date mono">Nov 2022 — Jun 2026</p>
+          <div>
+            <h3>B.Tech, Computer Science & Engineering</h3>
+            <p class="timeline__org">Noida Institute of Engineering & Technology · GPA 7.8</p>
+            <p>Vice President of the technical club (1,000+ members), organising hackathons and workshops.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="awards">
+        <div class="award reveal">
+          <p class="award__title">Flipkart GRiD</p>
+          <p class="muted">Semi-finalist</p>
+        </div>
+        <div class="award reveal">
+          <p class="award__title">Smart India Hackathon</p>
+          <p class="muted">Round 2 qualifier</p>
+        </div>
+        <div class="award reveal">
+          <p class="award__title">Tata Imagination Challenge</p>
+          <p class="muted">Round 2 qualifier</p>
+        </div>
+        <div class="award reveal">
+          <p class="award__title">LeetCode</p>
+          <p class="muted">1638 rating · 300+ solved</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <div class="section__head reveal">
+        <p class="kicker">04 · Skills</p>
+        <h2>Toolbox</h2>
+      </div>
+      <div class="skills">
+        <div class="skill-group reveal">
+          <h3>Languages</h3>
+          <ul class="tags"><li>Java</li><li>Python</li><li>C</li><li>SQL</li><li>TypeScript</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Backend</h3>
+          <ul class="tags"><li>Spring Boot</li><li>Spring Security</li><li>JWT</li><li>JPA / JDBC</li><li>REST APIs</li><li>Flyway</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Frontend</h3>
+          <ul class="tags"><li>React</li><li>Next.js</li><li>Tailwind</li><li>HTML / CSS</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Data & Cloud</h3>
+          <ul class="tags"><li>MySQL</li><li>MongoDB</li><li>AWS</li><li>Docker</li><li>XGBoost</li><li>Pandas</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Quality & Tools</h3>
+          <ul class="tags"><li>JUnit</li><li>Mockito</li><li>GitHub Actions</li><li>Git</li><li>Postman</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>CS Core</h3>
+          <ul class="tags"><li>DSA</li><li>OOP</li><li>DBMS</li><li>Operating Systems</li><li>Networks</li><li>Agile SDLC</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <div class="contact reveal">
+        <p class="kicker">05 · Contact</p>
+        <h2>Let's build something reliable.</h2>
+        <p class="muted">I'm looking for Software Development internship roles. The fastest way to reach me is email.</p>
+        <div class="contact__email">
+          <a class="btn btn--primary btn--lg" href="mailto:abhiwahi155@gmail.com">abhiwahi155@gmail.com</a>
+          <button class="btn btn--ghost btn--lg" id="copy-email" type="button" data-email="abhiwahi155@gmail.com">Copy</button>
+        </div>
+        <ul class="contact__links">
+          <li><a href="https://www.linkedin.com/in/abhiwahi/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://github.com/SuperCluster05" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://leetcode.com/u/Cluster15/" target="_blank" rel="noopener">LeetCode ↗</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year">2026</span> Abhijeet Singh</p>
+    <p class="muted">Built with plain HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="main.js" defer></script>
+</body>
+</html>
